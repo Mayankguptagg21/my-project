@@ -1,0 +1,26 @@
+div{
+    text-align: center;
+}
+form{
+    text-align: justify;
+}
+html{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-image: url("/Screenshot\ 2025-07-25\ 115124.png");
+    background-size: cover;
+}
+form{
+    background-color: rgb(53, 128, 141);
+    text-align: justify;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 60%;
+    margin:auto;
+    text-align: center;
+    height: auto;
+    padding:20px;
+    text-shadow:20px;
+}
